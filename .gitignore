@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local runtime SQLite database (auto-created on startup)
+class_app.db
+*.db-journal
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
